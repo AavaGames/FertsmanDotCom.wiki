@@ -6,10 +6,13 @@ This git contains scripts that pulls data from various databases onto Google She
 
 ### FertsmanCharts.js 
 
-
 #### Chart Options
 
+***
+
 #### Functions
+
+***
 
 #### FormatLinkWithVectors(spreadSheetID, sheetName, ...vectors)
 
@@ -45,3 +48,29 @@ Formats link to pull VECTORS from specific spreadsheet and sheet.
  *                        Example: "A:A", "A1:D50", "MV1:ZE800"
 
 #### SortJSONintoHeadersAndValues(json)
+
+ * Sorts Google Sheets v4 API json into headers and values that can be utilized by Chart.js
+ * @param {2D Array} json JSON to be sorted
+
+
+
+### LineChart.js
+
+#### SetupLineChart(chartName, link, ...rightAxis) 
+
+ * Creates a Line Chart using the Chart.js library
+ * @param {String} chartName Chart ID name to be called by html <canvas>
+ * @param {String} link The link/URL to the JSON
+ * @param {Number} rightAxis Rest syntax for all columns put on the right axis, count from 1.
+ *                           leave EMPTY if no right axis is desired.
+
+
+### ScatterChart.js
+
+#### SetupScatterChart(chartName, link, xAxis = 1, swapYAxisData = false)
+
+ * Creates a Line Chart using the Chart.js library
+ * @param {String} chartName Chart ID name to be called by html <canvas>
+ * @param {String} link The link/URL to the JSON
+ * @param {Number} xAxis Choose which dataset should be places on the x axis, do NOT count from 0
+ * @param {Boolean} swapYAxisData Swap Y axis if two Y axes are present
