@@ -1,5 +1,3 @@
-## Templates
-
 ### LineChart
 
 #### Using A1 notation
@@ -80,3 +78,6 @@ Body
             SetupLineChart('myChart', link, 3);
         }       
     </script>
+
+### Scatter Chart
+
