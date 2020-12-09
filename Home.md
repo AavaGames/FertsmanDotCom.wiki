@@ -2,6 +2,8 @@
 
 This git contains scripts that pulls data from various databases onto Google Sheets, and scripts that pull specific columns from Sheets to create charts using Chart.js.
 
+## [HTML Templates](https://github.com/AavaGames/FertsmanDotCom/wiki/HTML-Templates)
+
 ## Scripts
 
 ### FertsmanCharts.js 
