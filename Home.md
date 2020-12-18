@@ -67,6 +67,17 @@ This git contains scripts that pulls data from various databases onto Google She
 >  * Leave EMPTY if no right axis is desired.
 
 
+
+### SingleScatterChart.js
+
+#### SetupScatterChart(chartName, link, swapDataAxis = false) 
+
+> * Creates a Scatter Chart using the Chart.js library
+> * @param {String} chartName Chart ID name to be called by html <canvas>
+> * @param {String} link The link/URL to the JSON
+> * @param {String} swapDataAxis Swaps the axis of the data
+
+
 ### ScatterChart.js
 
 #### SetupScatterChart(chartName, link, xAxis = 1, swapYAxisData = false)
