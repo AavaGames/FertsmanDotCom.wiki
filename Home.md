@@ -75,7 +75,7 @@ This git contains scripts that pulls data from various databases onto Google She
 > * Creates a Scatter Chart using the Chart.js library
 > * @param {String} chartName Chart ID name to be called by html <canvas>
 > * @param {String} link The link/URL to the JSON
-> * @param {String} swapDataAxis Swaps the axis of the data
+> * @param {Boolean} swapDataAxis Swaps the axis of the data
 
 
 ### ScatterChart.js
